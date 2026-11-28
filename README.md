@@ -8,6 +8,8 @@ A local numerical estimation workbench for people and agents. Supply estimates
 and their provenance, combine them with unit-aware arithmetic, and preserve the
 resulting uncertainty and revision history.
 
+Planning a study with Stanton? Read the [workflow guide](docs/agent-research.md) before drafting the plan. It is available before installation.
+
 ## Copy and paste for agents
 
 Paste this entire block into a fresh coding-agent session, along with your
